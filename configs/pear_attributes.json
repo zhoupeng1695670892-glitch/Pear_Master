@@ -1,0 +1,77 @@
+{
+  "description": "Fixed normal, damage and nuisance attributes shared across A/B/C grades.",
+  "attributes": [
+    {
+      "name": "smooth_skin",
+      "role": "normal",
+      "prompts": [
+        "a pear with continuous smooth intact skin",
+        "an intact smooth pear skin surface"
+      ]
+    },
+    {
+      "name": "natural_blush",
+      "role": "normal",
+      "prompts": [
+        "natural reddish blush on smooth intact pear skin",
+        "a smooth pear surface with natural red coloration"
+      ]
+    },
+    {
+      "name": "superficial_scuff",
+      "role": "damage",
+      "prompts": [
+        "a superficial scuff on pear skin",
+        "a shallow abrasion on the surface of a pear"
+      ]
+    },
+    {
+      "name": "broken_skin",
+      "role": "damage",
+      "prompts": [
+        "a pear with a localized break in its skin",
+        "a torn patch of pear skin with exposed tissue"
+      ]
+    },
+    {
+      "name": "decayed_tissue",
+      "role": "damage",
+      "prompts": [
+        "a patch of decayed tissue with disrupted texture on a pear",
+        "rotting pear tissue with irregular dark discoloration"
+      ]
+    },
+    {
+      "name": "insect_hole",
+      "role": "damage",
+      "prompts": [
+        "an insect feeding hole with damaged edges in pear skin",
+        "a localized insect damage cavity on a pear"
+      ]
+    },
+    {
+      "name": "leaf_texture",
+      "role": "nuisance",
+      "prompts": [
+        "a leaf with veins covering part of a pear",
+        "leaf texture in front of a pear surface"
+      ]
+    },
+    {
+      "name": "shadow",
+      "role": "nuisance",
+      "prompts": [
+        "a soft leaf shadow across continuous pear skin",
+        "shaded smooth skin on a pear"
+      ]
+    },
+    {
+      "name": "highlight",
+      "role": "nuisance",
+      "prompts": [
+        "a bright reflection on glossy intact pear skin",
+        "a specular highlight on a smooth pear surface"
+      ]
+    }
+  ]
+}

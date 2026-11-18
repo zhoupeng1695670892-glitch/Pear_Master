@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pear-master"
+version = "0.3.1"
+description = "Local evidence, boundary-specific sufficient references and decision-preserving localization for on-tree pear grading"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+    {name = "Peng Zhou"},
+    {name = "Wei Chen"},
+    {name = "Yingchao Wang"},
+    {name = "Mingqi Kan"},
+    {name = "Bingyu Cao"},
+    {name = "Fengda Zhao"},
+]
+dependencies = ["torch>=2.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["pear_grading*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
